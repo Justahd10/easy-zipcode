@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "CEP Fácil",
+  "version": "1.0",
+  "description": "Extensão CEP Fácil para Google Chrome",
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["index.js"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["styles.css"],
+      "matches": ["http://*/*", "https://*/*"]
+    }
+  ]
+}

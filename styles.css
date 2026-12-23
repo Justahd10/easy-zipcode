@@ -1,0 +1,58 @@
+:host {
+  all: initial !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483647 !important;
+  display: block !important;
+  pointer-events: none !important;
+  font-family: Arial, sans-serif !important;
+  font-size: 16px !important;
+  line-height: normal !important;
+  color: #222 !important;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+.addr-details {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  display: flex;
+  flex-direction: column;
+  padding: 5px;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+}
+
+.addr-details > p,
+.addr-details > span {
+  display: block;
+  margin: 0;
+  padding: 10px 12px;
+  color: #9b1c1c;
+  background-color: #fff1f0;
+  border: 1px solid #f2b8b5;
+  border-left: 4px solid #d93025;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgb(0 0 0 / 15%);
+  font-size: 14px;
+}
+
+.address-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: white;
+  box-shadow: 0 2px 5px gray;
+  padding: 10px;
+  border-radius: 5px;
+  transition: transform 0.3s ease;
+}
+
+@starting-style {
+  .address-container {
+    transform: scale(0.5);
+  }
+}
